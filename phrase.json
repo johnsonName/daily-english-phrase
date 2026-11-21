@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-20",
-  "phrase": "Don't be silly. It's totally fine!",
-  "reading": "ドント・ビー・シリー。イッツ・トータリー・ファイン！",
-  "meaning": "バカなこと言わないで。全然大丈夫だよ！",
-  "word": "silly",
+  "date": "2026-11-21",
+  "phrase": "Ugh, I just need to get rid of it.",
+  "reading": "アグ、アイ・ジャスト・ニード・トゥ・ゲット・リッド・オブ・イット。",
+  "meaning": "もう、とにかくこれを処分しなきゃ。",
+  "word": "rid",
   "source": "Emily in Paris",
-  "note": "相手の遠慮や心配を軽く打ち消す定番。stupidより柔らかく、親しい相手に笑顔で使える。",
+  "note": "ridは単独よりget rid of ～の形が定番。物の処分から嫌な人・習慣・気分を追い払う時まで幅広く使える。",
   "examples": [
-    { "en": "I feel so silly wearing this beret.", "ja": "このベレー帽かぶってると、なんか間抜けな気分。" },
-    { "en": "That's a silly question. Of course you can come!", "ja": "そんなの聞くまでもないよ。もちろん来ていいって！" },
-    { "en": "Stop being silly and just ask him out.", "ja": "ふざけてないで、さっさと彼をデートに誘いなよ。" }
+    { "en": "We have to get rid of that logo. It's so dated.", "ja": "あのロゴは変えなきゃ。古臭すぎる。" },
+    { "en": "I can't get rid of this jet lag.", "ja": "この時差ボケが全然抜けないの。" },
+    { "en": "How do I get rid of him without being rude?", "ja": "失礼にならずに彼を追い払うにはどうしたらいい？" }
   ]
 }
