@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-21",
-  "phrase": "Ugh, I just need to get rid of it.",
-  "reading": "アグ、アイ・ジャスト・ニード・トゥ・ゲット・リッド・オブ・イット。",
-  "meaning": "もう、とにかくこれを処分しなきゃ。",
-  "word": "rid",
+  "date": "2026-11-22",
+  "phrase": "I've got so much stuff to do.",
+  "reading": "アイヴ ガット ソー マッチ スタッフ トゥ ドゥー",
+  "meaning": "やることが山ほどあるの。",
+  "word": "stuff",
   "source": "Emily in Paris",
-  "note": "ridは単独よりget rid of ～の形が定番。物の処分から嫌な人・習慣・気分を追い払う時まで幅広く使える。",
+  "note": "物でも用事でも話の中身でも、具体名を出さずにざっくり指せる超日常語。数えられないので a stuff とは言わない。",
   "examples": [
-    { "en": "We have to get rid of that logo. It's so dated.", "ja": "あのロゴは変えなきゃ。古臭すぎる。" },
-    { "en": "I can't get rid of this jet lag.", "ja": "この時差ボケが全然抜けないの。" },
-    { "en": "How do I get rid of him without being rude?", "ja": "失礼にならずに彼を追い払うにはどうしたらいい？" }
+    { "en": "Just grab your stuff, we're leaving.", "ja": "荷物持って、もう出るよ。" },
+    { "en": "I love this stuff. It's so Parisian!", "ja": "こういうの大好き。すごくパリっぽい！" },
+    { "en": "We talked about work stuff, mostly.", "ja": "ほとんど仕事の話をしてたよ。" }
   ]
 }
