@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-22",
-  "phrase": "I've got so much stuff to do.",
-  "reading": "アイヴ ガット ソー マッチ スタッフ トゥ ドゥー",
-  "meaning": "やることが山ほどあるの。",
-  "word": "stuff",
+  "date": "2026-11-23",
+  "phrase": "Wait, you did that deliberately?",
+  "reading": "ウェイト、ユー・ディッド・ザット・ディリバレットリー？",
+  "meaning": "待って、それわざとやったの？",
+  "word": "deliberately",
   "source": "Emily in Paris",
-  "note": "物でも用事でも話の中身でも、具体名を出さずにざっくり指せる超日常語。数えられないので a stuff とは言わない。",
+  "note": "相手の行動が偶然じゃなく「狙ってた」と気づいた時の驚き・ツッコミ。on purposeより少し強く意図的なニュアンス。",
   "examples": [
-    { "en": "Just grab your stuff, we're leaving.", "ja": "荷物持って、もう出るよ。" },
-    { "en": "I love this stuff. It's so Parisian!", "ja": "こういうの大好き。すごくパリっぽい！" },
-    { "en": "We talked about work stuff, mostly.", "ja": "ほとんど仕事の話をしてたよ。" }
+    { "en": "She deliberately left me off the guest list.", "ja": "彼女、わざと私をゲストリストから外したのよ。" },
+    { "en": "I didn't do it deliberately, I swear!", "ja": "わざとじゃないって、ほんとに！" },
+    { "en": "He's deliberately ignoring my texts.", "ja": "彼、わざと私のメッセージを無視してる。" }
   ]
 }
