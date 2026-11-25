@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-24",
-  "phrase": "Honestly? I'd prefer not to.",
-  "reading": "オネストリー？ アイド プリファー ノット トゥ",
-  "meaning": "正直言うと、遠慮したいかな。",
-  "word": "prefer",
-  "source": "Gossip Girl",
-  "note": "\"I'd prefer not to\"は角を立てずにやんわり断る定番。上品だけど芯のある断り方で、ブレア風。",
+  "date": "2026-11-25",
+  "phrase": "It was perfect, except for the rain.",
+  "reading": "イット・ワズ・パーフェクト、イクセプト・フォー・ザ・レイン",
+  "meaning": "雨以外は完璧だったよ。",
+  "word": "except for",
+  "source": "Emily in Paris",
+  "note": "「〜を除けば」。全体は良いけど一点だけ残念、という時に。文末に付け足すと会話っぽく自然。",
   "examples": [
-    { "en": "I'd prefer if you didn't tell Serena.", "ja": "セリーナには言わないでくれると助かるわ。" },
-    { "en": "Coffee or tea? — I prefer tea, thanks.", "ja": "コーヒーか紅茶？ — 紅茶がいいな、ありがとう。" },
-    { "en": "Honestly, I'd prefer to stay in tonight.", "ja": "正直、今夜は家にいたいな。" }
+    { "en": "Everyone came, except for Gabriel.", "ja": "ガブリエル以外はみんな来たよ。" },
+    { "en": "I love Paris, except for the attitude.", "ja": "パリは大好き、あの態度以外はね。" },
+    { "en": "The office was empty except for Sylvie.", "ja": "オフィスにはシルヴィー以外誰もいなかった。" }
   ]
 }
