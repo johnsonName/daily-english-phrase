@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-25",
-  "phrase": "It was perfect, except for the rain.",
-  "reading": "イット・ワズ・パーフェクト、イクセプト・フォー・ザ・レイン",
-  "meaning": "雨以外は完璧だったよ。",
-  "word": "except for",
+  "date": "2026-11-26",
+  "phrase": "Oh my God, I'm so relieved.",
+  "reading": "オー・マイ・ガッド、アイム・ソー・リリーヴド",
+  "meaning": "あぁ、本当に安心した。",
+  "word": "relieved",
   "source": "Emily in Paris",
-  "note": "「〜を除けば」。全体は良いけど一点だけ残念、という時に。文末に付け足すと会話っぽく自然。",
+  "note": "心配事が解決して肩の力が抜けた瞬間に。I'm relieved to hear that.（それを聞いて安心した）の形も定番。",
   "examples": [
-    { "en": "Everyone came, except for Gabriel.", "ja": "ガブリエル以外はみんな来たよ。" },
-    { "en": "I love Paris, except for the attitude.", "ja": "パリは大好き、あの態度以外はね。" },
-    { "en": "The office was empty except for Sylvie.", "ja": "オフィスにはシルヴィー以外誰もいなかった。" }
+    { "en": "I'm so relieved you're okay.", "ja": "あなたが無事で本当に安心した。" },
+    { "en": "Honestly, I'm relieved it's finally over.", "ja": "正直、やっと終わってホッとしてる。" },
+    { "en": "You look relieved. Good news?", "ja": "ホッとした顔してるね。いい知らせ？" }
   ]
 }
