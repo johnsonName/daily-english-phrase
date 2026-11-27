@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-26",
-  "phrase": "Oh my God, I'm so relieved.",
-  "reading": "オー・マイ・ガッド、アイム・ソー・リリーヴド",
-  "meaning": "あぁ、本当に安心した。",
-  "word": "relieved",
+  "date": "2026-11-27",
+  "phrase": "Okay, that is so inappropriate.",
+  "reading": "オーケー、ザット・イズ・ソー・インアプロープリエット",
+  "meaning": "ちょっと、それはさすがに不適切でしょ。",
+  "word": "inappropriate",
   "source": "Emily in Paris",
-  "note": "心配事が解決して肩の力が抜けた瞬間に。I'm relieved to hear that.（それを聞いて安心した）の形も定番。",
+  "note": "職場や場の空気にそぐわない言動へのツッコミ。軽く呆れる時にも、本気で注意する時にも使える。",
   "examples": [
-    { "en": "I'm so relieved you're okay.", "ja": "あなたが無事で本当に安心した。" },
-    { "en": "Honestly, I'm relieved it's finally over.", "ja": "正直、やっと終わってホッとしてる。" },
-    { "en": "You look relieved. Good news?", "ja": "ホッとした顔してるね。いい知らせ？" }
+    { "en": "You can't say that at work. It's inappropriate.", "ja": "職場でそれは言っちゃダメ。不適切だよ。" },
+    { "en": "Is this dress too inappropriate for the launch?", "ja": "このドレス、発表会には場違いすぎる？" },
+    { "en": "Sorry, that was totally inappropriate of me.", "ja": "ごめん、今のは完全に私が不適切だった。" }
   ]
 }
