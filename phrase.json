@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-27",
-  "phrase": "Okay, that is so inappropriate.",
-  "reading": "オーケー、ザット・イズ・ソー・インアプロープリエット",
-  "meaning": "ちょっと、それはさすがに不適切でしょ。",
-  "word": "inappropriate",
+  "date": "2026-11-28",
+  "phrase": "Okay, I'm calling my attorney.",
+  "reading": "オーケイ、アイム コーリング マイ アトーニー",
+  "meaning": "わかった、弁護士に電話するから。",
+  "word": "attorney",
   "source": "Emily in Paris",
-  "note": "職場や場の空気にそぐわない言動へのツッコミ。軽く呆れる時にも、本気で注意する時にも使える。",
+  "note": "attorneyは米国で「弁護士」の一般的な言い方。契約トラブルや揉め事で本気度を示す決め台詞に。",
   "examples": [
-    { "en": "You can't say that at work. It's inappropriate.", "ja": "職場でそれは言っちゃダメ。不適切だよ。" },
-    { "en": "Is this dress too inappropriate for the launch?", "ja": "このドレス、発表会には場違いすぎる？" },
-    { "en": "Sorry, that was totally inappropriate of me.", "ja": "ごめん、今のは完全に私が不適切だった。" }
+    { "en": "You'll be hearing from my attorney.", "ja": "うちの弁護士から連絡がいくから。" },
+    { "en": "Let me run the contract by my attorney first.", "ja": "まず契約書を弁護士に見てもらうね。" },
+    { "en": "Her attorney says we can't use the photos.", "ja": "彼女の弁護士があの写真は使えないって。" }
   ]
 }
