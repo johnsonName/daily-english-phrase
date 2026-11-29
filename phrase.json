@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-28",
-  "phrase": "Okay, I'm calling my attorney.",
-  "reading": "オーケイ、アイム コーリング マイ アトーニー",
-  "meaning": "わかった、弁護士に電話するから。",
-  "word": "attorney",
+  "date": "2026-11-29",
+  "phrase": "Oh, did I forget to mention that?",
+  "reading": "オー、ディド・アイ・フォゲット・トゥ・メンション・ザット？",
+  "meaning": "あれ、それ言ってなかったっけ？",
+  "word": "mention",
   "source": "Emily in Paris",
-  "note": "attorneyは米国で「弁護士」の一般的な言い方。契約トラブルや揉め事で本気度を示す決め台詞に。",
+  "note": "大事なことを後から明かす時のとぼけた一言。軽い言い訳やサプライズ演出にも使える。",
   "examples": [
-    { "en": "You'll be hearing from my attorney.", "ja": "うちの弁護士から連絡がいくから。" },
-    { "en": "Let me run the contract by my attorney first.", "ja": "まず契約書を弁護士に見てもらうね。" },
-    { "en": "Her attorney says we can't use the photos.", "ja": "彼女の弁護士があの写真は使えないって。" }
+    { "en": "Did I mention I'm moving to Paris?", "ja": "私がパリに引っ越すって言ったっけ？" },
+    { "en": "You never mentioned you had a boyfriend!", "ja": "彼氏いるなんて一言も言ってなかったじゃん！" },
+    { "en": "Don't mention it to Sylvie, okay?", "ja": "シルヴィーには言わないでね、いい？" }
   ]
 }
