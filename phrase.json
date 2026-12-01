@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-30",
-  "phrase": "We're looking to expand into Paris.",
-  "reading": "ウィア・ルッキング・トゥ・イクスパンド・イントゥ・パリス",
-  "meaning": "パリへの進出を考えているんです。",
-  "word": "expand",
-  "source": "Emily in Paris",
-  "note": "be looking to expandで「拡大を狙っている」。ビジネスの事業展開やSNSのフォロワー拡大で定番。",
+  "date": "2026-12-01",
+  "phrase": "Spare no expense. It's my party.",
+  "reading": "スペア・ノー・イクスペンス・イッツ・マイ・パーティー",
+  "meaning": "費用は惜しまないで。私のパーティーなんだから。",
+  "word": "expense",
+  "source": "Gossip Girl",
+  "note": "spare no expenseで「金に糸目をつけない」。アッパーイーストサイドのお嬢様気分で使える決め台詞。",
   "examples": [
-    { "en": "The brand wants to expand its reach in the U.S.", "ja": "そのブランドはアメリカでの影響力を広げたがってる。" },
-    { "en": "You need to expand your horizons a little.", "ja": "あなた、もう少し視野を広げた方がいいわ。" },
-    { "en": "We're expanding the team next quarter.", "ja": "来期はチームを拡大する予定よ。" }
+    { "en": "Don't worry about it. It's on my expense account.", "ja": "気にしないで。会社の経費で落とすから。" },
+    { "en": "All this at my expense? You're unbelievable.", "ja": "全部私の犠牲の上で？信じられない。" },
+    { "en": "Living in Manhattan is a huge expense.", "ja": "マンハッタン暮らしはすごくお金がかかる。" }
   ]
 }
