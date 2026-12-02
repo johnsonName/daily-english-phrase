@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-01",
-  "phrase": "Spare no expense. It's my party.",
-  "reading": "スペア・ノー・イクスペンス・イッツ・マイ・パーティー",
-  "meaning": "費用は惜しまないで。私のパーティーなんだから。",
-  "word": "expense",
-  "source": "Gossip Girl",
-  "note": "spare no expenseで「金に糸目をつけない」。アッパーイーストサイドのお嬢様気分で使える決め台詞。",
+  "date": "2026-12-02",
+  "phrase": "Don't worry, I'll take over from here.",
+  "reading": "ドント・ウォーリー・アイル・テイク・オーヴァー・フロム・ヒア",
+  "meaning": "心配しないで、ここからは私が引き継ぐから。",
+  "word": "take over",
+  "source": "Emily in Paris",
+  "note": "仕事や役割を引き継ぐ時の定番。from hereを付けると「ここから先は任せて」と頼もしい響きに。",
   "examples": [
-    { "en": "Don't worry about it. It's on my expense account.", "ja": "気にしないで。会社の経費で落とすから。" },
-    { "en": "All this at my expense? You're unbelievable.", "ja": "全部私の犠牲の上で？信じられない。" },
-    { "en": "Living in Manhattan is a huge expense.", "ja": "マンハッタン暮らしはすごくお金がかかる。" }
+    { "en": "Who's taking over the account while Sylvie's away?", "ja": "シルヴィーがいない間、誰がこの案件を引き継ぐの？" },
+    { "en": "Wait, you're taking over the company? Since when?", "ja": "待って、会社を継ぐの？いつから？" },
+    { "en": "Go home and rest. I'll take over the launch.", "ja": "帰って休んで。ローンチは私が引き継ぐから。" }
   ]
 }
