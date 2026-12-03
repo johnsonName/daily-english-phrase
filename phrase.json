@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-02",
-  "phrase": "Don't worry, I'll take over from here.",
-  "reading": "ドント・ウォーリー・アイル・テイク・オーヴァー・フロム・ヒア",
-  "meaning": "心配しないで、ここからは私が引き継ぐから。",
-  "word": "take over",
+  "date": "2026-12-03",
+  "phrase": "Nobody here appreciates my ideas.",
+  "reading": "ノーバディ・ヒア・アプリーシエイツ・マイ・アイディアズ",
+  "meaning": "ここでは誰も私のアイデアを評価してくれない。",
+  "word": "appreciate",
   "source": "Emily in Paris",
-  "note": "仕事や役割を引き継ぐ時の定番。from hereを付けると「ここから先は任せて」と頼もしい響きに。",
+  "note": "appreciateは感謝だけでなく「価値を認める・大切にする」の意味も。不満を漏らす時によく使う。",
   "examples": [
-    { "en": "Who's taking over the account while Sylvie's away?", "ja": "シルヴィーがいない間、誰がこの案件を引き継ぐの？" },
-    { "en": "Wait, you're taking over the company? Since when?", "ja": "待って、会社を継ぐの？いつから？" },
-    { "en": "Go home and rest. I'll take over the launch.", "ja": "帰って休んで。ローンチは私が引き継ぐから。" }
+    { "en": "You don't appreciate what you have until it's gone.", "ja": "失ってみるまで、そのありがたみはわからないものよ。" },
+    { "en": "The French really appreciate good wine and long lunches.", "ja": "フランス人は良いワインと長いランチを本当に大切にする。" },
+    { "en": "I just want Sylvie to appreciate my work for once.", "ja": "一度でいいからシルヴィーに私の仕事を認めてほしい。" }
   ]
 }
