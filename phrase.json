@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-03",
-  "phrase": "Nobody here appreciates my ideas.",
-  "reading": "ノーバディ・ヒア・アプリーシエイツ・マイ・アイディアズ",
-  "meaning": "ここでは誰も私のアイデアを評価してくれない。",
-  "word": "appreciate",
+  "date": "2026-12-04",
+  "phrase": "It's good, but it needs more polish.",
+  "reading": "イッツ グッド、バット イット ニーズ モア ポリッシュ",
+  "meaning": "いいけど、もう少し洗練させないとね。",
+  "word": "polish",
   "source": "Emily in Paris",
-  "note": "appreciateは感謝だけでなく「価値を認める・大切にする」の意味も。不満を漏らす時によく使う。",
+  "note": "名詞polishは「洗練さ・仕上げの磨き」。企画やプレゼンを褒めつつ、もう一押しを求める時に便利。",
   "examples": [
-    { "en": "You don't appreciate what you have until it's gone.", "ja": "失ってみるまで、そのありがたみはわからないものよ。" },
-    { "en": "The French really appreciate good wine and long lunches.", "ja": "フランス人は良いワインと長いランチを本当に大切にする。" },
-    { "en": "I just want Sylvie to appreciate my work for once.", "ja": "一度でいいからシルヴィーに私の仕事を認めてほしい。" }
+    { "en": "Your pitch has potential, but it lacks polish.", "ja": "君の提案は可能性はあるけど、洗練さに欠けるね。" },
+    { "en": "She handled the client with real polish.", "ja": "彼女は本当にスマートにクライアントに対応した。" },
+    { "en": "Give it one more polish before the launch.", "ja": "ローンチ前にもう一度仕上げをして。" }
   ]
 }
