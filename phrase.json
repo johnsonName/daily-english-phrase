@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-04",
-  "phrase": "It's good, but it needs more polish.",
-  "reading": "イッツ グッド、バット イット ニーズ モア ポリッシュ",
-  "meaning": "いいけど、もう少し洗練させないとね。",
-  "word": "polish",
+  "date": "2026-12-05",
+  "phrase": "I'm still waiting on confirmation.",
+  "reading": "アイム スティル ウェイティング オン コンファメイション",
+  "meaning": "まだ確認（の連絡）待ちなの。",
+  "word": "confirmation",
   "source": "Emily in Paris",
-  "note": "名詞polishは「洗練さ・仕上げの磨き」。企画やプレゼンを褒めつつ、もう一押しを求める時に便利。",
+  "note": "仕事で返事や確定連絡がまだ来ていない時の定番。waiting on は waiting for の口語版で、少し焦りや苛立ちも出せる。",
   "examples": [
-    { "en": "Your pitch has potential, but it lacks polish.", "ja": "君の提案は可能性はあるけど、洗練さに欠けるね。" },
-    { "en": "She handled the client with real polish.", "ja": "彼女は本当にスマートにクライアントに対応した。" },
-    { "en": "Give it one more polish before the launch.", "ja": "ローンチ前にもう一度仕上げをして。" }
+    { "en": "Did they sign? — I'm still waiting on confirmation.", "ja": "向こうサインした？—まだ確認待ち。" },
+    { "en": "I'll send you a confirmation email tonight.", "ja": "今夜、確認メールを送るね。" },
+    { "en": "We can't post anything without their confirmation.", "ja": "先方の確認なしには何も投稿できないわ。" }
   ]
 }
