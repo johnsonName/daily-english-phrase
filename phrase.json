@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-05",
-  "phrase": "I'm still waiting on confirmation.",
-  "reading": "アイム スティル ウェイティング オン コンファメイション",
-  "meaning": "まだ確認（の連絡）待ちなの。",
-  "word": "confirmation",
+  "date": "2026-12-06",
+  "phrase": "You can't just abandon the campaign now.",
+  "reading": "ユー キャント ジャスト アバンダン ザ キャンペーン ナウ",
+  "meaning": "今さらキャンペーンを投げ出すなんてできないでしょ。",
+  "word": "abandon",
   "source": "Emily in Paris",
-  "note": "仕事で返事や確定連絡がまだ来ていない時の定番。waiting on は waiting for の口語版で、少し焦りや苛立ちも出せる。",
+  "note": "途中で放り出す・見捨てるニュアンス。仕事や計画を諦めかけている相手を引き止める時にぴったり。",
   "examples": [
-    { "en": "Did they sign? — I'm still waiting on confirmation.", "ja": "向こうサインした？—まだ確認待ち。" },
-    { "en": "I'll send you a confirmation email tonight.", "ja": "今夜、確認メールを送るね。" },
-    { "en": "We can't post anything without their confirmation.", "ja": "先方の確認なしには何も投稿できないわ。" }
+    { "en": "He abandoned his car and walked home.", "ja": "彼は車を乗り捨てて歩いて帰った。" },
+    { "en": "Don't abandon me at this party, okay?", "ja": "このパーティーで私を置いていかないでよ？" },
+    { "en": "We had to abandon the plan last minute.", "ja": "土壇場でその計画を断念するしかなかった。" }
   ]
 }
