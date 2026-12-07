@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-06",
-  "phrase": "You can't just abandon the campaign now.",
-  "reading": "ユー キャント ジャスト アバンダン ザ キャンペーン ナウ",
-  "meaning": "今さらキャンペーンを投げ出すなんてできないでしょ。",
-  "word": "abandon",
+  "date": "2026-12-07",
+  "phrase": "I'm hurting too, you know.",
+  "reading": "アイム ハーティング トゥー ユー ノウ",
+  "meaning": "私だって傷ついてるんだからね。",
+  "word": "hurting",
   "source": "Emily in Paris",
-  "note": "途中で放り出す・見捨てるニュアンス。仕事や計画を諦めかけている相手を引き止める時にぴったり。",
+  "note": "be hurtingで心が痛んでいる・傷ついている状態。恋愛や友情のすれ違いで本音を漏らす時に。",
   "examples": [
-    { "en": "He abandoned his car and walked home.", "ja": "彼は車を乗り捨てて歩いて帰った。" },
-    { "en": "Don't abandon me at this party, okay?", "ja": "このパーティーで私を置いていかないでよ？" },
-    { "en": "We had to abandon the plan last minute.", "ja": "土壇場でその計画を断念するしかなかった。" }
+    { "en": "I know you're hurting right now.", "ja": "今つらいのはわかってるよ。" },
+    { "en": "She's still hurting after the breakup.", "ja": "彼女は別れてからまだ傷ついたままなの。" },
+    { "en": "Pretending you're fine isn't working. You're hurting.", "ja": "平気なふりしても無駄。傷ついてるでしょ。" }
   ]
 }
