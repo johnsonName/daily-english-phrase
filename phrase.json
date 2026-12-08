@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-07",
-  "phrase": "I'm hurting too, you know.",
-  "reading": "アイム ハーティング トゥー ユー ノウ",
-  "meaning": "私だって傷ついてるんだからね。",
-  "word": "hurting",
+  "date": "2026-12-08",
+  "phrase": "Excuse my French, but that's crap.",
+  "reading": "エクスキューズ・マイ・フレンチ、バット・ザッツ・クラップ",
+  "meaning": "汚い言葉で失礼、でもそれはクソだよ",
+  "word": "excuse",
   "source": "Emily in Paris",
-  "note": "be hurtingで心が痛んでいる・傷ついている状態。恋愛や友情のすれ違いで本音を漏らす時に。",
+  "note": "excuseは「大目に見る・許す」。Excuse my Frenchは汚い言葉を使う前後の決まり文句で、半分冗談のノリ。",
   "examples": [
-    { "en": "I know you're hurting right now.", "ja": "今つらいのはわかってるよ。" },
-    { "en": "She's still hurting after the breakup.", "ja": "彼女は別れてからまだ傷ついたままなの。" },
-    { "en": "Pretending you're fine isn't working. You're hurting.", "ja": "平気なふりしても無駄。傷ついてるでしょ。" }
+    { "en": "Please excuse the mess. I just moved in.", "ja": "散らかっててごめんね。引っ越してきたばかりなの。" },
+    { "en": "Excuse me for caring about this account!", "ja": "このクライアントを気にかけて悪かったわね！" },
+    { "en": "Nothing excuses what he said to her.", "ja": "彼が彼女に言ったことは何があっても許されない。" }
   ]
 }
