@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-08",
-  "phrase": "Excuse my French, but that's crap.",
-  "reading": "エクスキューズ・マイ・フレンチ、バット・ザッツ・クラップ",
-  "meaning": "汚い言葉で失礼、でもそれはクソだよ",
-  "word": "excuse",
+  "date": "2026-12-09",
+  "phrase": "We're together. That's all that matters.",
+  "reading": "ウィアー・トゥギャザー。ザッツ・オール・ザット・マターズ",
+  "meaning": "一緒にいられる。大事なのはそれだけよ",
+  "word": "matters",
   "source": "Emily in Paris",
-  "note": "excuseは「大目に見る・許す」。Excuse my Frenchは汚い言葉を使う前後の決まり文句で、半分冗談のノリ。",
+  "note": "matterは動詞で「重要である」。That's all that mattersは細かいことはいいから一番大事なのはそれ、と気持ちを締める決まり文句。",
   "examples": [
-    { "en": "Please excuse the mess. I just moved in.", "ja": "散らかっててごめんね。引っ越してきたばかりなの。" },
-    { "en": "Excuse me for caring about this account!", "ja": "このクライアントを気にかけて悪かったわね！" },
-    { "en": "Nothing excuses what he said to her.", "ja": "彼が彼女に言ったことは何があっても許されない。" }
+    { "en": "The client loved it. That's what matters.", "ja": "クライアントは気に入ってくれた。それが大事なの。" },
+    { "en": "It doesn't matter what Sylvie thinks.", "ja": "シルヴィーがどう思うかなんて関係ないわ。" },
+    { "en": "Let's not complicate matters, okay?", "ja": "話をややこしくするのはやめよう、ね？" }
   ]
 }
