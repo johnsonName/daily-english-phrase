@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-09",
-  "phrase": "We're together. That's all that matters.",
-  "reading": "ウィアー・トゥギャザー。ザッツ・オール・ザット・マターズ",
-  "meaning": "一緒にいられる。大事なのはそれだけよ",
-  "word": "matters",
+  "date": "2026-12-10",
+  "phrase": "I'm here to claim what's mine.",
+  "reading": "アイム ヒア トゥ クレイム ワッツ マイン",
+  "meaning": "自分のものを取り返しに（要求しに）来たの。",
+  "word": "claim",
   "source": "Emily in Paris",
-  "note": "matterは動詞で「重要である」。That's all that mattersは細かいことはいいから一番大事なのはそれ、と気持ちを締める決まり文句。",
+  "note": "claimは「当然の権利として要求する」。手柄・席・賞品などを堂々と主張する場面で使える",
   "examples": [
-    { "en": "The client loved it. That's what matters.", "ja": "クライアントは気に入ってくれた。それが大事なの。" },
-    { "en": "It doesn't matter what Sylvie thinks.", "ja": "シルヴィーがどう思うかなんて関係ないわ。" },
-    { "en": "Let's not complicate matters, okay?", "ja": "話をややこしくするのはやめよう、ね？" }
+    { "en": "She tried to claim all the credit for my idea.", "ja": "彼女は私のアイデアの手柄を全部自分のものにしようとした。" },
+    { "en": "I'd like to claim my refund, please.", "ja": "返金をお願いしたいのですが。" },
+    { "en": "Nobody claimed that seat, so it's mine.", "ja": "誰もその席を取ってなかったから、私のね。" }
   ]
 }
