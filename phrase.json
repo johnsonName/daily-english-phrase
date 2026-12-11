@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-10",
-  "phrase": "I'm here to claim what's mine.",
-  "reading": "アイム ヒア トゥ クレイム ワッツ マイン",
-  "meaning": "自分のものを取り返しに（要求しに）来たの。",
-  "word": "claim",
-  "source": "Emily in Paris",
-  "note": "claimは「当然の権利として要求する」。手柄・席・賞品などを堂々と主張する場面で使える",
+  "date": "2026-12-11",
+  "phrase": "As previously mentioned, I'm not going.",
+  "reading": "アズ プリーヴィアスリー メンションド、アイム ノット ゴーイング",
+  "meaning": "さっきも言ったけど、私は行かないから。",
+  "word": "previously mentioned",
+  "source": "Gossip Girl",
+  "note": "「前にも言った通り」。丁寧な言い回しをわざと使うと、皮肉っぽく突き放すニュアンスに",
   "examples": [
-    { "en": "She tried to claim all the credit for my idea.", "ja": "彼女は私のアイデアの手柄を全部自分のものにしようとした。" },
-    { "en": "I'd like to claim my refund, please.", "ja": "返金をお願いしたいのですが。" },
-    { "en": "Nobody claimed that seat, so it's mine.", "ja": "誰もその席を取ってなかったから、私のね。" }
+    { "en": "As previously mentioned, the deadline is Friday.", "ja": "先ほどお伝えした通り、締め切りは金曜です。" },
+    { "en": "The previously mentioned guy? Yeah, he's here.", "ja": "さっき話してた彼？うん、来てるよ。" },
+    { "en": "Like I previously mentioned, I'm over him.", "ja": "前にも言ったけど、彼のことはもう吹っ切れてるの。" }
   ]
 }
