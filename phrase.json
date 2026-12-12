@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-11",
-  "phrase": "As previously mentioned, I'm not going.",
-  "reading": "アズ プリーヴィアスリー メンションド、アイム ノット ゴーイング",
-  "meaning": "さっきも言ったけど、私は行かないから。",
-  "word": "previously mentioned",
-  "source": "Gossip Girl",
-  "note": "「前にも言った通り」。丁寧な言い回しをわざと使うと、皮肉っぽく突き放すニュアンスに",
+  "date": "2026-12-12",
+  "phrase": "I'm so thirsty. Wine, anyone?",
+  "reading": "アイム ソー サースティ。ワイン、エニワン？",
+  "meaning": "めっちゃ喉渇いた。誰かワイン飲む？",
+  "word": "thirsty",
+  "source": "Emily in Paris",
+  "note": "喉が渇いた時の口語。so を付けると感情がこもる。〜, anyone? は周りに軽く提案する定番の言い方。",
   "examples": [
-    { "en": "As previously mentioned, the deadline is Friday.", "ja": "先ほどお伝えした通り、締め切りは金曜です。" },
-    { "en": "The previously mentioned guy? Yeah, he's here.", "ja": "さっき話してた彼？うん、来てるよ。" },
-    { "en": "Like I previously mentioned, I'm over him.", "ja": "前にも言ったけど、彼のことはもう吹っ切れてるの。" }
+    { "en": "I'm dying of thirst. Is there any water?", "ja": "喉カラカラ。お水ある？" },
+    { "en": "All that walking made me so thirsty.", "ja": "あんなに歩いたから、すごく喉が渇いた。" },
+    { "en": "Are you thirsty? I'll grab us some drinks.", "ja": "喉渇いてる？飲み物取ってくるね。" }
   ]
 }
