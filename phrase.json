@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-12",
-  "phrase": "I'm so thirsty. Wine, anyone?",
-  "reading": "アイム ソー サースティ。ワイン、エニワン？",
-  "meaning": "めっちゃ喉渇いた。誰かワイン飲む？",
-  "word": "thirsty",
+  "date": "2026-12-13",
+  "phrase": "Oh, what a relief!",
+  "reading": "オー、ワット ア リリーフ！",
+  "meaning": "あー、ほっとした！",
+  "word": "relief",
   "source": "Emily in Paris",
-  "note": "喉が渇いた時の口語。so を付けると感情がこもる。〜, anyone? は周りに軽く提案する定番の言い方。",
+  "note": "心配事が片付いた瞬間の「よかった〜」。That's a relief. も定番。仕事の山場を越えた時に。",
   "examples": [
-    { "en": "I'm dying of thirst. Is there any water?", "ja": "喉カラカラ。お水ある？" },
-    { "en": "All that walking made me so thirsty.", "ja": "あんなに歩いたから、すごく喉が渇いた。" },
-    { "en": "Are you thirsty? I'll grab us some drinks.", "ja": "喉渇いてる？飲み物取ってくるね。" }
+    { "en": "The client signed? Oh, what a relief!", "ja": "クライアントがサインした？あー、ほっとした！" },
+    { "en": "You found my phone? That's such a relief.", "ja": "携帯見つけてくれたの？本当に助かった。" },
+    { "en": "It was a huge relief to hear you're okay.", "ja": "あなたが無事だって聞いて本当に安心した。" }
   ]
 }
