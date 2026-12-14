@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-13",
-  "phrase": "Oh, what a relief!",
-  "reading": "オー、ワット ア リリーフ！",
-  "meaning": "あー、ほっとした！",
-  "word": "relief",
+  "date": "2026-12-14",
+  "phrase": "Wait, are you familiar with our brand?",
+  "reading": "ウェイト、アー ユー ファミリアー ウィズ アワー ブランド？",
+  "meaning": "待って、うちのブランドのことはご存じ？",
+  "word": "are you familiar with …?",
   "source": "Emily in Paris",
-  "note": "心配事が片付いた瞬間の「よかった〜」。That's a relief. も定番。仕事の山場を越えた時に。",
+  "note": "Do you know〜?より丁寧で大人っぽい「〜はご存じ？」。商談や初対面で相手の知識を探るときに。",
   "examples": [
-    { "en": "The client signed? Oh, what a relief!", "ja": "クライアントがサインした？あー、ほっとした！" },
-    { "en": "You found my phone? That's such a relief.", "ja": "携帯見つけてくれたの？本当に助かった。" },
-    { "en": "It was a huge relief to hear you're okay.", "ja": "あなたが無事だって聞いて本当に安心した。" }
+    { "en": "Are you familiar with Savoir's work?", "ja": "サヴォワールの仕事はご存じですか？" },
+    { "en": "Are you familiar with this neighborhood at all?", "ja": "この辺りのことって少しは知ってる？" },
+    { "en": "Sorry, I'm not familiar with that word.", "ja": "ごめん、その言葉知らないんだ。" }
   ]
 }
