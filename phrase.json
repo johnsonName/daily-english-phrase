@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-14",
-  "phrase": "Wait, are you familiar with our brand?",
-  "reading": "ウェイト、アー ユー ファミリアー ウィズ アワー ブランド？",
-  "meaning": "待って、うちのブランドのことはご存じ？",
-  "word": "are you familiar with …?",
+  "date": "2026-12-15",
+  "phrase": "I'll need Sylvie's approval first.",
+  "reading": "アイル ニード シルヴィーズ アプルーヴァル ファースト",
+  "meaning": "まずシルヴィーの許可をもらわないと。",
+  "word": "approval",
   "source": "Emily in Paris",
-  "note": "Do you know〜?より丁寧で大人っぽい「〜はご存じ？」。商談や初対面で相手の知識を探るときに。",
+  "note": "上司やクライアントの「OK」が要るときの定番。即答を避けて時間を稼ぐ便利な一言にもなる。",
   "examples": [
-    { "en": "Are you familiar with Savoir's work?", "ja": "サヴォワールの仕事はご存じですか？" },
-    { "en": "Are you familiar with this neighborhood at all?", "ja": "この辺りのことって少しは知ってる？" },
-    { "en": "Sorry, I'm not familiar with that word.", "ja": "ごめん、その言葉知らないんだ。" }
+    { "en": "We can't post anything without the client's approval.", "ja": "クライアントの承認なしには何も投稿できないよ。" },
+    { "en": "Since when do I need your approval?", "ja": "いつからあなたの許可が必要になったの？" },
+    { "en": "She finally gave it her stamp of approval.", "ja": "彼女、やっとゴーサインを出してくれた。" }
   ]
 }
