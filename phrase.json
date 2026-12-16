@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-15",
-  "phrase": "I'll need Sylvie's approval first.",
-  "reading": "アイル ニード シルヴィーズ アプルーヴァル ファースト",
-  "meaning": "まずシルヴィーの許可をもらわないと。",
-  "word": "approval",
+  "date": "2026-12-16",
+  "phrase": "Okay, but try to see it from my perspective.",
+  "reading": "オーケイ バット トライ トゥ シー イット フロム マイ パースペクティヴ",
+  "meaning": "ねえ、でも私の立場（見方）からも考えてみてよ。",
+  "word": "perspective",
   "source": "Emily in Paris",
-  "note": "上司やクライアントの「OK」が要るときの定番。即答を避けて時間を稼ぐ便利な一言にもなる。",
+  "note": "相手に自分の視点を理解してほしい時の定番。口論やプレゼンで相手の見方を変えたい場面に。",
   "examples": [
-    { "en": "We can't post anything without the client's approval.", "ja": "クライアントの承認なしには何も投稿できないよ。" },
-    { "en": "Since when do I need your approval?", "ja": "いつからあなたの許可が必要になったの？" },
-    { "en": "She finally gave it her stamp of approval.", "ja": "彼女、やっとゴーサインを出してくれた。" }
+    { "en": "It's all about perspective.", "ja": "結局は見方次第だよ。" },
+    { "en": "Paris really gave me a fresh perspective.", "ja": "パリに来て、本当に新しい視点をもらえた。" },
+    { "en": "Let's keep things in perspective, okay?", "ja": "冷静に、大局的に考えようよ。" }
   ]
 }
