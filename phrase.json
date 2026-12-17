@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-16",
-  "phrase": "Okay, but try to see it from my perspective.",
-  "reading": "オーケイ バット トライ トゥ シー イット フロム マイ パースペクティヴ",
-  "meaning": "ねえ、でも私の立場（見方）からも考えてみてよ。",
-  "word": "perspective",
+  "date": "2026-12-17",
+  "phrase": "Wait, now you're confusing me.",
+  "reading": "ウェイト ナウ ユア コンフューズィング ミー",
+  "meaning": "待って、ますます混乱してきたんだけど。",
+  "word": "confuse",
   "source": "Emily in Paris",
-  "note": "相手に自分の視点を理解してほしい時の定番。口論やプレゼンで相手の見方を変えたい場面に。",
+  "note": "相手の説明がややこしくて頭が追いつかない時に。軽く笑いながら言えば角が立たない。",
   "examples": [
-    { "en": "It's all about perspective.", "ja": "結局は見方次第だよ。" },
-    { "en": "Paris really gave me a fresh perspective.", "ja": "パリに来て、本当に新しい視点をもらえた。" },
-    { "en": "Let's keep things in perspective, okay?", "ja": "冷静に、大局的に考えようよ。" }
+    { "en": "Sorry, I'm a little confused. Is it a yes or a no?", "ja": "ごめん、ちょっと混乱してる。イエスなの？ノーなの？" },
+    { "en": "French dating rules totally confuse me.", "ja": "フランスの恋愛ルールって本当にわけがわからない。" },
+    { "en": "Don't confuse being rude with being honest.", "ja": "失礼なのと正直なのを混同しないで。" }
   ]
 }
