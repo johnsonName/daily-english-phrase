@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-17",
-  "phrase": "Wait, now you're confusing me.",
-  "reading": "ウェイト ナウ ユア コンフューズィング ミー",
-  "meaning": "待って、ますます混乱してきたんだけど。",
-  "word": "confuse",
+  "date": "2026-12-18",
+  "phrase": "It just lacks a little je ne sais quoi.",
+  "reading": "イット ジャスト ラックス ア リトル ジュヌセクワ",
+  "meaning": "ちょっと何かが足りないのよね。",
+  "word": "lack",
   "source": "Emily in Paris",
-  "note": "相手の説明がややこしくて頭が追いつかない時に。軽く笑いながら言えば角が立たない。",
+  "note": "悪くないけど決め手に欠ける時の柔らかいダメ出し。lackは他動詞なのでofは不要。",
   "examples": [
-    { "en": "Sorry, I'm a little confused. Is it a yes or a no?", "ja": "ごめん、ちょっと混乱してる。イエスなの？ノーなの？" },
-    { "en": "French dating rules totally confuse me.", "ja": "フランスの恋愛ルールって本当にわけがわからない。" },
-    { "en": "Don't confuse being rude with being honest.", "ja": "失礼なのと正直なのを混同しないで。" }
+    { "en": "The campaign lacks energy. We need something bold.", "ja": "このキャンペーン、勢いが足りない。大胆な何かが必要よ。" },
+    { "en": "What he lacks in charm, he makes up for in money.", "ja": "彼は魅力に欠ける分、お金でカバーしてる。" },
+    { "en": "It's not a lack of talent. It's a lack of confidence.", "ja": "才能がないんじゃない。自信が足りないだけ。" }
   ]
 }
