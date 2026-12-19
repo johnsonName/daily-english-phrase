@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-18",
-  "phrase": "It just lacks a little je ne sais quoi.",
-  "reading": "イット ジャスト ラックス ア リトル ジュヌセクワ",
-  "meaning": "ちょっと何かが足りないのよね。",
-  "word": "lack",
+  "date": "2026-12-19",
+  "phrase": "Okay, I have to admit, I'm impressed.",
+  "reading": "オウケイ アイ ハフタ アドミット アイム インプレスト",
+  "meaning": "正直、感心しちゃった。",
+  "word": "impress",
   "source": "Emily in Paris",
-  "note": "悪くないけど決め手に欠ける時の柔らかいダメ出し。lackは他動詞なのでofは不要。",
+  "note": "期待してなかった相手を認める時の定番。I'm impressedは「感心した」、受け身形で使うのが自然。",
   "examples": [
-    { "en": "The campaign lacks energy. We need something bold.", "ja": "このキャンペーン、勢いが足りない。大胆な何かが必要よ。" },
-    { "en": "What he lacks in charm, he makes up for in money.", "ja": "彼は魅力に欠ける分、お金でカバーしてる。" },
-    { "en": "It's not a lack of talent. It's a lack of confidence.", "ja": "才能がないんじゃない。自信が足りないだけ。" }
+    { "en": "You speak French now? I'm impressed.", "ja": "今はフランス語話せるの？すごいじゃない。" },
+    { "en": "We need a pitch that'll really impress the client.", "ja": "クライアントを本気でうならせる提案が必要よ。" },
+    { "en": "Don't try so hard to impress him.", "ja": "彼に気に入られようと頑張りすぎないで。" }
   ]
 }
