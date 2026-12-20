@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-19",
-  "phrase": "Okay, I have to admit, I'm impressed.",
-  "reading": "オウケイ アイ ハフタ アドミット アイム インプレスト",
-  "meaning": "正直、感心しちゃった。",
-  "word": "impress",
+  "date": "2026-12-20",
+  "phrase": "Can you confirm that for me?",
+  "reading": "キャン ユー コンファーム ザット フォー ミー？",
+  "meaning": "それ、確認してもらえる？",
+  "word": "confirm",
   "source": "Emily in Paris",
-  "note": "期待してなかった相手を認める時の定番。I'm impressedは「感心した」、受け身形で使うのが自然。",
+  "note": "仕事で日時や詳細の確認を頼む定番。\"for me\"を付けると柔らかく自然な依頼になる。",
   "examples": [
-    { "en": "You speak French now? I'm impressed.", "ja": "今はフランス語話せるの？すごいじゃない。" },
-    { "en": "We need a pitch that'll really impress the client.", "ja": "クライアントを本気でうならせる提案が必要よ。" },
-    { "en": "Don't try so hard to impress him.", "ja": "彼に気に入られようと頑張りすぎないで。" }
+    { "en": "Just confirming we're still on for lunch?", "ja": "ランチの約束、まだ大丈夫だよね？" },
+    { "en": "Can you confirm the venue by Friday?", "ja": "金曜までに会場を確定してもらえる？" },
+    { "en": "I can't confirm or deny that.", "ja": "それについては肯定も否定もできないわ。" }
   ]
 }
