@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-20",
-  "phrase": "Can you confirm that for me?",
-  "reading": "キャン ユー コンファーム ザット フォー ミー？",
-  "meaning": "それ、確認してもらえる？",
-  "word": "confirm",
+  "date": "2026-12-21",
+  "phrase": "Trust me, I can be very patient.",
+  "reading": "トラスト ミー、アイ キャン ビー ヴェリー ペイシェント",
+  "meaning": "言っておくけど、私はとことん忍耐強く待てるの。",
+  "word": "patient",
   "source": "Emily in Paris",
-  "note": "仕事で日時や詳細の確認を頼む定番。\"for me\"を付けると柔らかく自然な依頼になる。",
+  "note": "簡単には諦めないという余裕を見せる一言。恋の駆け引きや仕事の交渉で使える。",
   "examples": [
-    { "en": "Just confirming we're still on for lunch?", "ja": "ランチの約束、まだ大丈夫だよね？" },
-    { "en": "Can you confirm the venue by Friday?", "ja": "金曜までに会場を確定してもらえる？" },
-    { "en": "I can't confirm or deny that.", "ja": "それについては肯定も否定もできないわ。" }
+    { "en": "Thanks for being so patient with me.", "ja": "私に根気よく付き合ってくれてありがとう。" },
+    { "en": "Just be patient. He'll call.", "ja": "焦らないで。彼、きっと電話してくるから。" },
+    { "en": "I'm trying to be patient, but come on!", "ja": "我慢しようとはしてるけど、いい加減にしてよ！" }
   ]
 }
