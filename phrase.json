@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-22",
-  "phrase": "Get comfy. This might take a while.",
-  "reading": "ゲット カンフィ。ディス マイト テイク ア ワイル",
-  "meaning": "くつろいでて。ちょっと長くなるかも。",
-  "word": "comfy",
+  "date": "2026-12-23",
+  "phrase": "I love the confidence, but no.",
+  "reading": "アイ ラヴ ザ カンフィデンス、バット ノー",
+  "meaning": "その自信は素敵だけど、ダメ。",
+  "word": "confidence",
   "source": "Emily in Paris",
-  "note": "comfyはcomfortableのくだけた形。友達に長い話を始める前や、待ってもらう時に使える。",
+  "note": "強気な提案や誘いを、相手を立てつつ軽やかに断る一言。親しい間柄で冗談っぽく使うのが自然。",
   "examples": [
-    { "en": "This couch is so comfy, I could fall asleep.", "ja": "このソファ、快適すぎて寝ちゃいそう。" },
-    { "en": "Those heels are cute, but are they comfy?", "ja": "そのヒールかわいいけど、履き心地はいいの？" },
-    { "en": "Thanks for having me. Your place is so comfy!", "ja": "招いてくれてありがとう。すごく居心地のいい家だね！" }
+    { "en": "I wish I had your confidence.", "ja": "あなたみたいな自信が私にもあればなあ。" },
+    { "en": "Thanks for the vote of confidence!", "ja": "信頼してくれてありがとう！" },
+    { "en": "That pitch really boosted my confidence.", "ja": "あのプレゼンでかなり自信がついたよ。" }
   ]
 }
