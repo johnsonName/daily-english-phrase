@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-23",
-  "phrase": "I love the confidence, but no.",
-  "reading": "アイ ラヴ ザ カンフィデンス、バット ノー",
-  "meaning": "その自信は素敵だけど、ダメ。",
-  "word": "confidence",
+  "date": "2026-12-24",
+  "phrase": "Sorry, am I interrupting something?",
+  "reading": "ソーリー、アム アイ インタラプティング サムシング？",
+  "meaning": "ごめん、お邪魔だった？",
+  "word": "interrupt",
   "source": "Emily in Paris",
-  "note": "強気な提案や誘いを、相手を立てつつ軽やかに断る一言。親しい間柄で冗談っぽく使うのが自然。",
+  "note": "会話中や取り込み中の場に入ってしまった時の一言。いい雰囲気の二人に出くわした時にも使える。",
   "examples": [
-    { "en": "I wish I had your confidence.", "ja": "あなたみたいな自信が私にもあればなあ。" },
-    { "en": "Thanks for the vote of confidence!", "ja": "信頼してくれてありがとう！" },
-    { "en": "That pitch really boosted my confidence.", "ja": "あのプレゼンでかなり自信がついたよ。" }
+    { "en": "Sorry to interrupt, but we need to go.", "ja": "話の途中でごめん、もう行かないと。" },
+    { "en": "Can you stop interrupting me for a second?", "ja": "ちょっと話を遮らないでくれる？" },
+    { "en": "No, you're not interrupting. Come on in!", "ja": "ううん、邪魔じゃないよ。入って！" }
   ]
 }
