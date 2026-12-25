@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-24",
-  "phrase": "Sorry, am I interrupting something?",
-  "reading": "ソーリー、アム アイ インタラプティング サムシング？",
-  "meaning": "ごめん、お邪魔だった？",
-  "word": "interrupt",
+  "date": "2026-12-25",
+  "phrase": "Can we not have this conversation now?",
+  "reading": "キャン ウィ ノット ハヴ ディス カンバセーション ナウ？",
+  "meaning": "今その話するの、やめない？",
+  "word": "conversation",
   "source": "Emily in Paris",
-  "note": "会話中や取り込み中の場に入ってしまった時の一言。いい雰囲気の二人に出くわした時にも使える。",
+  "note": "気まずい話題や口論を避けたい時の一言。Can we not ...? は「〜するのやめない？」という少しうんざりした響き。",
   "examples": [
-    { "en": "Sorry to interrupt, but we need to go.", "ja": "話の途中でごめん、もう行かないと。" },
-    { "en": "Can you stop interrupting me for a second?", "ja": "ちょっと話を遮らないでくれる？" },
-    { "en": "No, you're not interrupting. Come on in!", "ja": "ううん、邪魔じゃないよ。入って！" }
+    { "en": "We need to have a serious conversation.", "ja": "ちゃんと真剣に話し合わないとね。" },
+    { "en": "Sorry, I couldn't help overhearing your conversation.", "ja": "ごめん、会話が聞こえてきちゃって。" },
+    { "en": "Well, that was an awkward conversation.", "ja": "いやあ、気まずい会話だったね。" }
   ]
 }
