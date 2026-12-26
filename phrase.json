@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-25",
-  "phrase": "Can we not have this conversation now?",
-  "reading": "キャン ウィ ノット ハヴ ディス カンバセーション ナウ？",
-  "meaning": "今その話するの、やめない？",
-  "word": "conversation",
+  "date": "2026-12-26",
+  "phrase": "I'm gonna take that as a compliment.",
+  "reading": "アイム ガナ テイク ザット アズ ア カンプリメント",
+  "meaning": "それ、褒め言葉として受け取っておくね。",
+  "word": "compliment",
   "source": "Emily in Paris",
-  "note": "気まずい話題や口論を避けたい時の一言。Can we not ...? は「〜するのやめない？」という少しうんざりした響き。",
+  "note": "皮肉や微妙なコメントを、明るく前向きにかわす時の一言。gonna は going to のくだけた形。",
   "examples": [
-    { "en": "We need to have a serious conversation.", "ja": "ちゃんと真剣に話し合わないとね。" },
-    { "en": "Sorry, I couldn't help overhearing your conversation.", "ja": "ごめん、会話が聞こえてきちゃって。" },
-    { "en": "Well, that was an awkward conversation.", "ja": "いやあ、気まずい会話だったね。" }
+    { "en": "Was that a compliment or an insult?", "ja": "今のって褒め言葉？それとも嫌味？" },
+    { "en": "Coming from her, that's a huge compliment.", "ja": "あの人が言うなら、最高の褒め言葉だよ。" },
+    { "en": "Just take the compliment, okay?", "ja": "いいから素直に受け取りなよ。" }
   ]
 }
