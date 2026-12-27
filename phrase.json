@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-26",
-  "phrase": "I'm gonna take that as a compliment.",
-  "reading": "アイム ガナ テイク ザット アズ ア カンプリメント",
-  "meaning": "それ、褒め言葉として受け取っておくね。",
-  "word": "compliment",
+  "date": "2026-12-27",
+  "phrase": "That's a bold choice. I love it.",
+  "reading": "ザッツ ア ボウルド チョイス。アイ ラヴ イット",
+  "meaning": "大胆なチョイスだね。すごくいい。",
+  "word": "bold",
   "source": "Emily in Paris",
-  "note": "皮肉や微妙なコメントを、明るく前向きにかわす時の一言。gonna は going to のくだけた形。",
+  "note": "服や企画など、攻めた選択を褒める一言。I love it. を付けないと皮肉に聞こえることもある。",
   "examples": [
-    { "en": "Was that a compliment or an insult?", "ja": "今のって褒め言葉？それとも嫌味？" },
-    { "en": "Coming from her, that's a huge compliment.", "ja": "あの人が言うなら、最高の褒め言葉だよ。" },
-    { "en": "Just take the compliment, okay?", "ja": "いいから素直に受け取りなよ。" }
+    { "en": "Red pants? That's bold.", "ja": "赤いパンツ？攻めてるね。" },
+    { "en": "It was a bold move, but it worked.", "ja": "大胆な一手だったけど、うまくいったね。" },
+    { "en": "Let's try something a little bolder.", "ja": "もう少し思い切ったことをやってみようよ。" }
   ]
 }
