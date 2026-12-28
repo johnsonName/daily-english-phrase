@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-27",
-  "phrase": "That's a bold choice. I love it.",
-  "reading": "ザッツ ア ボウルド チョイス。アイ ラヴ イット",
-  "meaning": "大胆なチョイスだね。すごくいい。",
-  "word": "bold",
+  "date": "2026-12-28",
+  "phrase": "Don't refer to me as \"the American.\"",
+  "reading": "ドント リファー トゥ ミー アズ ジ アメリカン",
+  "meaning": "私のことを「あのアメリカ人」って呼ばないで。",
+  "word": "refer",
   "source": "Emily in Paris",
-  "note": "服や企画など、攻めた選択を褒める一言。I love it. を付けないと皮肉に聞こえることもある。",
+  "note": "refer to A as B で「AをBと呼ぶ」。call より少し改まった響きで、呼び方に物申すときにぴったり。",
   "examples": [
-    { "en": "Red pants? That's bold.", "ja": "赤いパンツ？攻めてるね。" },
-    { "en": "It was a bold move, but it worked.", "ja": "大胆な一手だったけど、うまくいったね。" },
-    { "en": "Let's try something a little bolder.", "ja": "もう少し思い切ったことをやってみようよ。" }
+    { "en": "Is that the guy you were referring to?", "ja": "あなたが言ってたのって、あの人のこと？" },
+    { "en": "She refers to him as her \"ex-boss.\"", "ja": "彼女は彼のことを「元上司」って呼んでるの。" },
+    { "en": "Just refer to the email I sent you.", "ja": "私が送ったメールを参照してね。" }
   ]
 }
