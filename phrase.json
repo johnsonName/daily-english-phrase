@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-28",
-  "phrase": "Don't refer to me as \"the American.\"",
-  "reading": "ドント リファー トゥ ミー アズ ジ アメリカン",
-  "meaning": "私のことを「あのアメリカ人」って呼ばないで。",
-  "word": "refer",
+  "date": "2026-12-29",
+  "phrase": "I rarely do this on a first date.",
+  "reading": "アイ レアリー ドゥ ディス オン ア ファースト デイト",
+  "meaning": "初デートでこんなこと、めったにしないんだけどね。",
+  "word": "rarely",
   "source": "Emily in Paris",
-  "note": "refer to A as B で「AをBと呼ぶ」。call より少し改まった響きで、呼び方に物申すときにぴったり。",
+  "note": "rarely は「めったに〜ない」。これだけで否定の意味になるので not は不要。「普段はしないけど今日は特別」と匂わせる一言。",
   "examples": [
-    { "en": "Is that the guy you were referring to?", "ja": "あなたが言ってたのって、あの人のこと？" },
-    { "en": "She refers to him as her \"ex-boss.\"", "ja": "彼女は彼のことを「元上司」って呼んでるの。" },
-    { "en": "Just refer to the email I sent you.", "ja": "私が送ったメールを参照してね。" }
+    { "en": "I rarely get a weekend off.", "ja": "週末に休めることなんてめったにないの。" },
+    { "en": "He's rarely wrong about these things.", "ja": "こういうことに関して、彼はめったに外さないよ。" },
+    { "en": "We rarely see each other anymore.", "ja": "最近はもうほとんど会ってないんだ。" }
   ]
 }
