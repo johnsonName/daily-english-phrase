@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-29",
-  "phrase": "I rarely do this on a first date.",
-  "reading": "アイ レアリー ドゥ ディス オン ア ファースト デイト",
-  "meaning": "初デートでこんなこと、めったにしないんだけどね。",
-  "word": "rarely",
+  "date": "2026-12-30",
+  "phrase": "Sorry, I just needed to vent.",
+  "reading": "ソーリー、アイ ジャスト ニーディッド トゥ ヴェント",
+  "meaning": "ごめん、ちょっと愚痴を吐き出したかっただけ。",
+  "word": "vent",
   "source": "Emily in Paris",
-  "note": "rarely は「めったに〜ない」。これだけで否定の意味になるので not は不要。「普段はしないけど今日は特別」と匂わせる一言。",
+  "note": "vent は溜まった怒りや不満を吐き出すこと。助言が欲しいのではなく、ただ聞いてほしかった時に使える一言。",
   "examples": [
-    { "en": "I rarely get a weekend off.", "ja": "週末に休めることなんてめったにないの。" },
-    { "en": "He's rarely wrong about these things.", "ja": "こういうことに関して、彼はめったに外さないよ。" },
-    { "en": "We rarely see each other anymore.", "ja": "最近はもうほとんど会ってないんだ。" }
+    { "en": "Can I vent for a second?", "ja": "ちょっとだけ愚痴ってもいい？" },
+    { "en": "She called me to vent about her boss.", "ja": "彼女、上司の愚痴を言いたくて電話してきたの。" },
+    { "en": "Go ahead, vent. I'm all ears.", "ja": "いいよ、吐き出して。ちゃんと聞くから。" }
   ]
 }
