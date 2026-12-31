@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-30",
-  "phrase": "Sorry, I just needed to vent.",
-  "reading": "ソーリー、アイ ジャスト ニーディッド トゥ ヴェント",
-  "meaning": "ごめん、ちょっと愚痴を吐き出したかっただけ。",
-  "word": "vent",
+  "date": "2026-12-31",
+  "phrase": "Hardest call I have ever had to make.",
+  "reading": "ハーデスト コール アイ ハヴ エヴァー ハッド トゥ メイク",
+  "meaning": "今までで一番つらい決断だった。",
+  "word": "I have ever had to make",
   "source": "Emily in Paris",
-  "note": "vent は溜まった怒りや不満を吐き出すこと。助言が欲しいのではなく、ただ聞いてほしかった時に使える一言。",
+  "note": "「最上級＋I have ever had to make」で「今までで一番〜な（決断など）」と強調。文頭の It's the を省いた口語形。",
   "examples": [
-    { "en": "Can I vent for a second?", "ja": "ちょっとだけ愚痴ってもいい？" },
-    { "en": "She called me to vent about her boss.", "ja": "彼女、上司の愚痴を言いたくて電話してきたの。" },
-    { "en": "Go ahead, vent. I'm all ears.", "ja": "いいよ、吐き出して。ちゃんと聞くから。" }
+    { "en": "It's the toughest choice I have ever had to make.", "ja": "今までで一番難しい選択だよ。" },
+    { "en": "That was the most awkward toast I have ever had to make.", "ja": "あんなに気まずい乾杯の挨拶をしたのは初めて。" },
+    { "en": "This is the weirdest call I have ever had to make.", "ja": "こんな変な電話をかけるのは初めてだよ。" }
   ]
 }
