@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-31",
-  "phrase": "Hardest call I have ever had to make.",
-  "reading": "ハーデスト コール アイ ハヴ エヴァー ハッド トゥ メイク",
-  "meaning": "今までで一番つらい決断だった。",
-  "word": "I have ever had to make",
+  "date": "2027-01-01",
+  "phrase": "Relax. Think of it as insurance.",
+  "reading": "リラックス シンク オヴ イット アズ インシュアランス",
+  "meaning": "落ち着いて。保険だと思えばいいよ。",
+  "word": "insurance",
   "source": "Emily in Paris",
-  "note": "「最上級＋I have ever had to make」で「今までで一番〜な（決断など）」と強調。文頭の It's the を省いた口語形。",
+  "note": "本来の「保険」に加え、「万一への備え」の比喩でもよく使う。心配する相手に予備プランを勧めるときに便利。",
   "examples": [
-    { "en": "It's the toughest choice I have ever had to make.", "ja": "今までで一番難しい選択だよ。" },
-    { "en": "That was the most awkward toast I have ever had to make.", "ja": "あんなに気まずい乾杯の挨拶をしたのは初めて。" },
-    { "en": "This is the weirdest call I have ever had to make.", "ja": "こんな変な電話をかけるのは初めてだよ。" }
+    { "en": "I brought a second dress. Call it insurance.", "ja": "ドレスをもう1着持ってきたの。まあ、保険ってことで。" },
+    { "en": "Does your insurance cover this?", "ja": "これ、あなたの保険でカバーされる？" },
+    { "en": "Please tell me you got travel insurance.", "ja": "旅行保険に入ったって言ってよ、お願いだから。" }
   ]
 }
